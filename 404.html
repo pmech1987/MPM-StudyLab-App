@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>MPM StudyLab – Plain-English Study &amp; Timetable App</title>
+    <meta name="theme-color" content="#0F766E" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0B1220" media="(prefers-color-scheme: dark)" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="MPM StudyLab" />
+    <meta name="application-name" content="MPM StudyLab" />
+    <meta name="author" content="Mthokozisi Prince Masheloane (MPM)" />
+    <meta
+      name="keywords"
+      content="MPM StudyLab, MPM, Mthokozisi Prince Masheloane, beginner study app, plain English study notes, practice quiz generator, flashcards, university timetable scanner, class reminders, offline study studio"
+    />
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <meta
+      name="description"
+      content="Turn class notes into plain-English lessons, quizzes, flashcards, and photo-scanned campus timetables with MPM StudyLab. Works offline."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MPM StudyLab" />
+    <meta
+      property="og:title"
+      content="MPM StudyLab – Plain-English Study &amp; Timetable App"
+    />
+    <meta
+      property="og:description"
+      content="Turn class notes into plain-English lessons, quizzes, flashcards, and photo-scanned campus timetables with MPM StudyLab. Works offline."
+    />
+    <meta property="og:image" content="pwa-512x512.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="MPM StudyLab – Plain-English Study &amp; Timetable App"
+    />
+    <meta
+      name="twitter:description"
+      content="Turn class notes into plain-English lessons, quizzes, flashcards, and photo-scanned campus timetables with MPM StudyLab. Works offline."
+    />
+    <meta name="twitter:image" content="pwa-512x512.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "MPM StudyLab",
+        "alternateName": ["MPM StudyLab by Mthokozisi Prince Masheloane", "MPM Study Studio"],
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "All",
+        "description": "A beginner-friendly, offline-ready study and campus timetable app by Mthokozisi Prince Masheloane (MPM) that turns dense notes into plain-English lessons, detailed notebooks, randomized practice quizzes, voice read-aloud, and photo-scanned class reminders.",
+        "author": {
+          "@type": "Person",
+          "name": "Mthokozisi Prince Masheloane",
+          "alternateName": "MPM"
+        },
+        "creator": {
+          "@type": "Person",
+          "name": "Mthokozisi Prince Masheloane",
+          "alternateName": "MPM"
+        },
+        "featureList": [
+          "Plain-English note simplifier and jargon decoder",
+          "3-Pass self-learning OCR scanner with dark-mode inversion and 2x2/3x3 desktop screenshot zoom",
+          "24-checklist 15-pass study pack verification engine and 30-slot dual-checksum backup vault",
+          "Interactive lessons with detailed study notebooks and quick-check quizzes",
+          "Randomized practice exams and spaced-repetition flashcards",
+          "Energy-matched study session planner and honest foggy-topic review queue",
+          "Photo-scanned university timetable with morning get-ready and walk-to-class reminders",
+          "Offline Progressive Web App support and device voice read-aloud"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('plainpath_study_studio_v1');
+          var pref = 'system';
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && typeof parsed.readingTheme === 'string') {
+              pref = parsed.readingTheme;
+            }
+          }
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var resolved =
+            pref === 'system' ? (prefersDark ? 'night' : 'paper') : pref;
+          if (
+            resolved !== 'paper' &&
+            resolved !== 'sepia' &&
+            resolved !== 'dim' &&
+            resolved !== 'night'
+          ) {
+            resolved = prefersDark ? 'night' : 'paper';
+          }
+          document.documentElement.dataset.readingTheme = resolved;
+          if (resolved === 'dim' || resolved === 'night') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-CN3abkje.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B6NNmOO5.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body class="bg-[#F6F5F0] text-[#171B1A] antialiased selection:bg-teal-100 selection:text-teal-900">
+    <div id="root"></div>
+  </body>
+</html>
